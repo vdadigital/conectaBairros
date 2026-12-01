@@ -4,6 +4,10 @@ O Balcão de serviços é um mural de anúncios de mão de obra. Entre com Googl
 
 Em **Pergunte à IA**, escreva uma pergunta sobre os serviços cadastrados. O navegador seleciona até 12 anúncios de profissionais do catálogo público e o servidor pede ao Gemini uma resposta com até três anúncios relacionados. Perguntas sem correspondência podem receber uma resposta sem sugestões. O resultado depende dos anúncios cadastrados e da seleção inicial por termos.
 
+## Cidadania digital
+
+A página `cidadania-digital.php` reúne orientações sobre segurança, desinformação, uso ético da IA e convivência online, além de um simulador interativo e links para recursos externos. O acesso está no menu principal de `index.php`; os estilos e o comportamento do simulador ficam em `assets/css/cidadania-digital.css` e `assets/js/cidadania-digital.js`.
+
 ## Rodar localmente
 
 1. Extraia o ZIP e abra o PowerShell na pasta que contém `index.php`.

@@ -70,6 +70,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
         <nav aria-label="Seções do Conecta Bairros" class="mb-6 flex flex-wrap gap-3">
             <a href="#balcao" class="rounded-lg bg-white px-4 py-3 font-semibold text-blue-800 shadow-sm">Balcão de serviços</a>
             <a href="#pesquisa-ia" class="rounded-lg bg-white px-4 py-3 font-semibold text-blue-800 shadow-sm">Pergunte à IA</a>
+            <a href="cidadania-digital.php" class="rounded-lg bg-white px-4 py-3 font-semibold text-blue-800 shadow-sm">Cidadania digital</a>
         </nav>
         
         <div class="account-bar">
